@@ -1,0 +1,6 @@
+framework module Pods_MahjongPhysicsArena {
+  umbrella header "Pods-MahjongPhysicsArena-umbrella.h"
+
+  export *
+  module * { export * }
+}

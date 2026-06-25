@@ -1,0 +1,4 @@
+${PODS_ROOT}/Target Support Files/Pods-MahjongPhysicsArena/Pods-MahjongPhysicsArena-frameworks.sh
+${BUILT_PRODUCTS_DIR}/Adjust/AdjustSdk.framework
+${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/AdjustSignature/AdjustSigSdk.framework/AdjustSigSdk
