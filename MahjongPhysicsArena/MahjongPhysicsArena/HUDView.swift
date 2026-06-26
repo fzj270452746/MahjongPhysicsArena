@@ -22,9 +22,11 @@ final class HUDView: UIView {
     private let titleLabel = UILabel()
     private let subtitleLabel = UILabel()
     private let hintLabel = UILabel()
+    private let counterPanel = UIView()
     private let counterLabel = UILabel()
     private let menuButton = UIButton(type: .system)
 
+    private let scrim = UIView()
     private let banner = UIView()
     private let bannerLabel = UILabel()
     private let bannerDetail = UILabel()
@@ -46,10 +48,10 @@ final class HUDView: UIView {
     override init(frame: CGRect) {
         super.init(frame: frame)
         isUserInteractionEnabled = true
+        setupProgress()
         setupObjective()
         setupCounter()
         setupMenu()
-        setupProgress()
         setupBanner()
     }
 
@@ -75,10 +77,14 @@ final class HUDView: UIView {
     private func setupObjective() {
         objectivePanel.translatesAutoresizingMaskIntoConstraints = false
         addSubview(objectivePanel)
+        let objWidth = objectivePanel.widthAnchor.constraint(equalToConstant: 320)
+        objWidth.priority = .defaultHigh
         NSLayoutConstraint.activate([
             objectivePanel.leadingAnchor.constraint(equalTo: safeAreaLayoutGuide.leadingAnchor, constant: 16),
             objectivePanel.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor, constant: 12),
-            objectivePanel.widthAnchor.constraint(equalToConstant: 320)
+            objWidth,
+            // Never let the left panel reach the centre progress panel.
+            objectivePanel.trailingAnchor.constraint(lessThanOrEqualTo: progressPanel.leadingAnchor, constant: -12)
         ])
 
         titleLabel.font = .systemFont(ofSize: 22, weight: .heavy)
@@ -111,14 +117,16 @@ final class HUDView: UIView {
     private func setupCounter() {
         // Wrap the label in a container: glass goes on the container (behind),
         // the label is a subview on top — otherwise the blur covers the text.
-        let panel = UIView()
+        let panel = counterPanel
         panel.translatesAutoresizingMaskIntoConstraints = false
         addSubview(panel)
         NSLayoutConstraint.activate([
             panel.trailingAnchor.constraint(equalTo: safeAreaLayoutGuide.trailingAnchor, constant: -16),
             panel.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor, constant: 18),
             panel.widthAnchor.constraint(equalToConstant: 150),
-            panel.heightAnchor.constraint(equalToConstant: 44)
+            panel.heightAnchor.constraint(equalToConstant: 44),
+            // Never let the centre progress panel reach the counter.
+            progressPanel.trailingAnchor.constraint(lessThanOrEqualTo: panel.leadingAnchor, constant: -12)
         ])
         panel.layoutIfNeeded()
         panel.applyGlass(cornerRadius: 14)
@@ -158,10 +166,13 @@ final class HUDView: UIView {
     private func setupProgress() {
         progressPanel.translatesAutoresizingMaskIntoConstraints = false
         addSubview(progressPanel)
+        let progWidth = progressPanel.widthAnchor.constraint(equalToConstant: 300)
+        progWidth.priority = .defaultHigh
         NSLayoutConstraint.activate([
             progressPanel.centerXAnchor.constraint(equalTo: centerXAnchor),
             progressPanel.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor, constant: 12),
-            progressPanel.widthAnchor.constraint(equalToConstant: 300)
+            progWidth,
+            progressPanel.widthAnchor.constraint(greaterThanOrEqualToConstant: 160)
         ])
 
         progressLabel.font = .monospacedDigitSystemFont(ofSize: 13, weight: .semibold)
@@ -265,13 +276,31 @@ final class HUDView: UIView {
     // MARK: Win/Lose banner (centre)
 
     private func setupBanner() {
+        // Full-screen dimming scrim that separates the modal banner from the
+        // live game view behind it. Added before the banner so it sits below.
+        scrim.translatesAutoresizingMaskIntoConstraints = false
+        scrim.backgroundColor = UIColor.black.withAlphaComponent(0.6)
+        scrim.isHidden = true
+        addSubview(scrim)
+        NSLayoutConstraint.activate([
+            scrim.topAnchor.constraint(equalTo: topAnchor),
+            scrim.bottomAnchor.constraint(equalTo: bottomAnchor),
+            scrim.leadingAnchor.constraint(equalTo: leadingAnchor),
+            scrim.trailingAnchor.constraint(equalTo: trailingAnchor)
+        ])
+
         banner.translatesAutoresizingMaskIntoConstraints = false
         banner.isHidden = true
         addSubview(banner)
+        let bannerWidth = banner.widthAnchor.constraint(equalToConstant: 360)
+        bannerWidth.priority = .defaultHigh
         NSLayoutConstraint.activate([
             banner.centerXAnchor.constraint(equalTo: centerXAnchor),
             banner.centerYAnchor.constraint(equalTo: centerYAnchor),
-            banner.widthAnchor.constraint(equalToConstant: 360)
+            bannerWidth,
+            // Stay inside the screen on narrow / compatibility-mode layouts.
+            banner.leadingAnchor.constraint(greaterThanOrEqualTo: safeAreaLayoutGuide.leadingAnchor, constant: 24),
+            banner.trailingAnchor.constraint(lessThanOrEqualTo: safeAreaLayoutGuide.trailingAnchor, constant: -24)
         ])
 
         bannerLabel.font = .systemFont(ofSize: 34, weight: .black)
@@ -316,6 +345,7 @@ final class HUDView: UIView {
         subtitleLabel.text = level.subtitle.uppercased()
         hintLabel.text = level.hint
         banner.isHidden = true
+        scrim.isHidden = true
     }
 
     func updateCounter(remaining: Int, budget: Int) {
@@ -367,6 +397,16 @@ final class HUDView: UIView {
     }
 
     private func presentBanner() {
+        // The HUD sits *below* the supply panel / instruction label /
+        // orientation button in the game view. Lift the whole HUD above its
+        // siblings so the scrim covers them and the banner isn't occluded.
+        superview?.bringSubviewToFront(self)
+        // Bring scrim + banner to the very front inside the HUD too.
+        bringSubviewToFront(scrim)
+        bringSubviewToFront(banner)
+        scrim.isHidden = false
+        scrim.alpha = 0
+        UIView.animate(withDuration: 0.25) { self.scrim.alpha = 1 }
         banner.isHidden = false
         banner.popIn()
     }

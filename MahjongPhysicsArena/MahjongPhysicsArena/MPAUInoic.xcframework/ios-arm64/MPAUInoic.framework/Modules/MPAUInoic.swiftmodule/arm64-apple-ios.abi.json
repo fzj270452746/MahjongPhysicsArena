@@ -6,6 +6,1222 @@
     "children": [
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Dezxre",
+        "printedName": "Dezxre",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "view",
+            "printedName": "view",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6DezxreP4viewSo6UIViewCvp",
+            "mangledName": "$s9MPAUInoic6DezxreP4viewSo6UIViewCvp",
+            "moduleName": "MPAUInoic",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MPAUInoic6DezxreP4viewSo6UIViewCvg",
+                "mangledName": "$s9MPAUInoic6DezxreP4viewSo6UIViewCvg",
+                "moduleName": "MPAUInoic",
+                "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
+                "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "cistctg",
+            "printedName": "cistctg(u:jcui:bke:ets:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6DezxreP7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
+            "mangledName": "$s9MPAUInoic6DezxreP7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
+            "moduleName": "MPAUInoic",
+            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
+            "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6DezxreP4stopyyF",
+            "mangledName": "$s9MPAUInoic6DezxreP4stopyyF",
+            "moduleName": "MPAUInoic",
+            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
+            "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:9MPAUInoic6DezxreP",
+        "mangledName": "$s9MPAUInoic6DezxreP",
+        "moduleName": "MPAUInoic",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Ddiunc",
+        "printedName": "Ddiunc",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "wv",
+            "printedName": "wv",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6DdiuncC2wv33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSo9WKWebViewCSgvp",
+            "mangledName": "$s9MPAUInoic6DdiuncC2wv33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSo9WKWebViewCSgvp",
+            "moduleName": "MPAUInoic",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "hsiuos",
+            "printedName": "hsiuos",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6DdiuncC6hsiuos33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSSvp",
+            "mangledName": "$s9MPAUInoic6DdiuncC6hsiuos33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSSvp",
+            "moduleName": "MPAUInoic",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "bcuan",
+            "printedName": "bcuan",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6DdiuncC5bcuan33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSDyS2SGSgvp",
+            "mangledName": "$s9MPAUInoic6DdiuncC5bcuan33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSDyS2SGSgvp",
+            "moduleName": "MPAUInoic",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "view",
+            "printedName": "view",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6DdiuncC4viewSo6UIViewCvp",
+            "mangledName": "$s9MPAUInoic6DdiuncC4viewSo6UIViewCvp",
+            "moduleName": "MPAUInoic",
+            "declAttributes": [
+              "Final"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MPAUInoic6DdiuncC4viewSo6UIViewCvg",
+                "mangledName": "$s9MPAUInoic6DdiuncC4viewSo6UIViewCvg",
+                "moduleName": "MPAUInoic",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "cistctg",
+            "printedName": "cistctg(u:jcui:bke:ets:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6DdiuncC7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
+            "mangledName": "$s9MPAUInoic6DdiuncC7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
+            "moduleName": "MPAUInoic",
+            "declAttributes": [
+              "Final"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6DdiuncC4stopyyF",
+            "mangledName": "$s9MPAUInoic6DdiuncC4stopyyF",
+            "moduleName": "MPAUInoic",
+            "declAttributes": [
+              "Final"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Ddiunc",
+                "printedName": "MPAUInoic.Ddiunc",
+                "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc(im)init",
+            "mangledName": "$s9MPAUInoic6DdiuncCACycfc",
+            "moduleName": "MPAUInoic",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:decidePolicyFor:decisionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKNavigationAction",
+                "printedName": "WebKit.WKNavigationAction",
+                "usr": "c:objc(cs)WKNavigationAction"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WebKit.WKNavigationActionPolicy) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKNavigationActionPolicy",
+                    "printedName": "WebKit.WKNavigationActionPolicy",
+                    "usr": "c:@E@WKNavigationActionPolicy"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)webView:decidePolicyForNavigationAction:decisionHandler:",
+            "mangledName": "$s9MPAUInoic6DdiuncC7webView_15decidePolicyFor15decisionHandlerySo05WKWebD0C_So18WKNavigationActionCySo0klF0VctF",
+            "moduleName": "MPAUInoic",
+            "objc_name": "webView:decidePolicyForNavigationAction:decisionHandler:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:createWebViewWith:for:windowFeatures:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebViewConfiguration",
+                "printedName": "WebKit.WKWebViewConfiguration",
+                "usr": "c:objc(cs)WKWebViewConfiguration"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKNavigationAction",
+                "printedName": "WebKit.WKNavigationAction",
+                "usr": "c:objc(cs)WKNavigationAction"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWindowFeatures",
+                "printedName": "WebKit.WKWindowFeatures",
+                "usr": "c:objc(cs)WKWindowFeatures"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
+            "mangledName": "$s9MPAUInoic6DdiuncC7webView_09createWebD4With3for14windowFeaturesSo05WKWebD0CSgAI_So0kD13ConfigurationCSo18WKNavigationActionCSo08WKWindowJ0CtF",
+            "moduleName": "MPAUInoic",
+            "objc_name": "webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "userContentController",
+            "printedName": "userContentController(_:didReceive:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKUserContentController",
+                "printedName": "WebKit.WKUserContentController",
+                "usr": "c:objc(cs)WKUserContentController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKScriptMessage",
+                "printedName": "WebKit.WKScriptMessage",
+                "usr": "c:objc(cs)WKScriptMessage"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)userContentController:didReceiveScriptMessage:",
+            "mangledName": "$s9MPAUInoic6DdiuncC21userContentController_10didReceiveySo06WKUserdE0C_So15WKScriptMessageCtF",
+            "moduleName": "MPAUInoic",
+            "objc_name": "userContentController:didReceiveScriptMessage:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc",
+        "mangledName": "$s9MPAUInoic6DdiuncC",
+        "moduleName": "MPAUInoic",
+        "declAttributes": [
+          "Final",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Dezxre",
+            "printedName": "Dezxre",
+            "usr": "s:9MPAUInoic6DezxreP",
+            "mangledName": "$s9MPAUInoic6DezxreP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic"
+      },
+      {
+        "kind": "Import",
+        "name": "ObjectiveC",
+        "printedName": "ObjectiveC",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OIjdne",
+        "printedName": "OIjdne",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "kco1",
+            "printedName": "kco1(k1:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6OIjdneP4kco12k1ySS_tF",
+            "mangledName": "$s9MPAUInoic6OIjdneP4kco12k1ySS_tF",
+            "moduleName": "MPAUInoic",
+            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.OIjdne>",
+            "sugared_genericSig": "<Self where Self : MPAUInoic.OIjdne>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:9MPAUInoic6OIjdneP",
+        "mangledName": "$s9MPAUInoic6OIjdneP",
+        "moduleName": "MPAUInoic",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Yicncxo",
+        "printedName": "Yicncxo",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "make",
+            "printedName": "make()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OIjdne",
+                "printedName": "any MPAUInoic.OIjdne",
+                "usr": "s:9MPAUInoic6OIjdneP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic7YicncxoO4makeAA6OIjdne_pyFZ",
+            "mangledName": "$s9MPAUInoic7YicncxoO4makeAA6OIjdne_pyFZ",
+            "moduleName": "MPAUInoic",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9MPAUInoic7YicncxoO",
+        "mangledName": "$s9MPAUInoic7YicncxoO",
+        "moduleName": "MPAUInoic",
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AdjustSdk",
+        "printedName": "AdjustSdk",
+        "declKind": "Import",
+        "moduleName": "MPAUInoic",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KMncbhe",
+        "printedName": "KMncbhe",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "kco1",
+            "printedName": "kco1(k1:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic7KMncbheC4kco12k1ySS_tF",
+            "mangledName": "$s9MPAUInoic7KMncbheC4kco12k1ySS_tF",
+            "moduleName": "MPAUInoic",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "adjustEventTrackingSucceeded",
+            "printedName": "adjustEventTrackingSucceeded(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AdjustSdk.ADJEventSuccess?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADJEventSuccess",
+                    "printedName": "AdjustSdk.ADJEventSuccess",
+                    "usr": "c:objc(cs)ADJEventSuccess"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)adjustEventTrackingSucceeded:",
+            "mangledName": "$s9MPAUInoic7KMncbheC28adjustEventTrackingSucceededyySo15ADJEventSuccessCSgF",
+            "moduleName": "MPAUInoic",
+            "objc_name": "adjustEventTrackingSucceeded:",
+            "declAttributes": [
+              "Final",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "adjustEventTrackingFailed",
+            "printedName": "adjustEventTrackingFailed(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AdjustSdk.ADJEventFailure?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADJEventFailure",
+                    "printedName": "AdjustSdk.ADJEventFailure",
+                    "usr": "c:objc(cs)ADJEventFailure"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)adjustEventTrackingFailed:",
+            "mangledName": "$s9MPAUInoic7KMncbheC25adjustEventTrackingFailedyySo15ADJEventFailureCSgF",
+            "moduleName": "MPAUInoic",
+            "objc_name": "adjustEventTrackingFailed:",
+            "declAttributes": [
+              "Final",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KMncbhe",
+                "printedName": "MPAUInoic.KMncbhe",
+                "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)init",
+            "mangledName": "$s9MPAUInoic7KMncbheCACycfc",
+            "moduleName": "MPAUInoic",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe",
+        "mangledName": "$s9MPAUInoic7KMncbheC",
+        "moduleName": "MPAUInoic",
+        "declAttributes": [
+          "Final",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "OIjdne",
+            "printedName": "OIjdne",
+            "usr": "s:9MPAUInoic6OIjdneP",
+            "mangledName": "$s9MPAUInoic6OIjdneP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Rbchud",
+        "printedName": "Rbchud",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Rbchud",
+                "printedName": "MPAUInoic.Rbchud",
+                "usr": "s:9MPAUInoic6RbchudC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6RbchudC6sharedACvpZ",
+            "mangledName": "$s9MPAUInoic6RbchudC6sharedACvpZ",
+            "moduleName": "MPAUInoic",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Rbchud",
+                    "printedName": "MPAUInoic.Rbchud",
+                    "usr": "s:9MPAUInoic6RbchudC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MPAUInoic6RbchudC6sharedACvgZ",
+                "mangledName": "$s9MPAUInoic6RbchudC6sharedACvgZ",
+                "moduleName": "MPAUInoic",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pipeline",
+            "printedName": "pipeline",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Uncbucxi",
+                "printedName": "MPAUInoic.Uncbucxi",
+                "usr": "s:9MPAUInoic8Uncbucxi33_AC1D084B002528A126B4087F79D86223LLC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MPAUInoic6RbchudC8pipeline33_AC1D084B002528A126B4087F79D86223LLAA8UncbucxiAELLCvp",
+            "mangledName": "$s9MPAUInoic6RbchudC8pipeline33_AC1D084B002528A126B4087F79D86223LLAA8UncbucxiAELLCvp",
+            "moduleName": "MPAUInoic",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Function",
+            "name": "nvuuae",
+            "printedName": "nvuuae(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MPAUInoic6RbchudC6nvuuaeyySDyS2SG_AEtF",
+            "mangledName": "$s9MPAUInoic6RbchudC6nvuuaeyySDyS2SG_AEtF",
+            "moduleName": "MPAUInoic",
+            "declAttributes": [
+              "Final"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:9MPAUInoic6RbchudC",
+        "mangledName": "$s9MPAUInoic6RbchudC",
+        "moduleName": "MPAUInoic",
+        "declAttributes": [
+          "Final",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -2338,1222 +3554,6 @@
             "printedName": "UITraitChangeObservable",
             "usr": "s:5UIKit23UITraitChangeObservableP",
             "mangledName": "$s5UIKit23UITraitChangeObservableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic"
-      },
-      {
-        "kind": "Import",
-        "name": "ObjectiveC",
-        "printedName": "ObjectiveC",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic"
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "OIjdne",
-        "printedName": "OIjdne",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "kco1",
-            "printedName": "kco1(k1:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6OIjdneP4kco12k1ySS_tF",
-            "mangledName": "$s9MPAUInoic6OIjdneP4kco12k1ySS_tF",
-            "moduleName": "MPAUInoic",
-            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.OIjdne>",
-            "sugared_genericSig": "<Self where Self : MPAUInoic.OIjdne>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Protocol",
-        "usr": "s:9MPAUInoic6OIjdneP",
-        "mangledName": "$s9MPAUInoic6OIjdneP",
-        "moduleName": "MPAUInoic",
-        "declAttributes": [
-          "RawDocComment"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Yicncxo",
-        "printedName": "Yicncxo",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "make",
-            "printedName": "make()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "OIjdne",
-                "printedName": "any MPAUInoic.OIjdne",
-                "usr": "s:9MPAUInoic6OIjdneP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic7YicncxoO4makeAA6OIjdne_pyFZ",
-            "mangledName": "$s9MPAUInoic7YicncxoO4makeAA6OIjdne_pyFZ",
-            "moduleName": "MPAUInoic",
-            "static": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Enum",
-        "usr": "s:9MPAUInoic7YicncxoO",
-        "mangledName": "$s9MPAUInoic7YicncxoO",
-        "moduleName": "MPAUInoic",
-        "isEnumExhaustive": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "AdjustSdk",
-        "printedName": "AdjustSdk",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "KMncbhe",
-        "printedName": "KMncbhe",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "kco1",
-            "printedName": "kco1(k1:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic7KMncbheC4kco12k1ySS_tF",
-            "mangledName": "$s9MPAUInoic7KMncbheC4kco12k1ySS_tF",
-            "moduleName": "MPAUInoic",
-            "declAttributes": [
-              "Final",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "adjustEventTrackingSucceeded",
-            "printedName": "adjustEventTrackingSucceeded(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "AdjustSdk.ADJEventSuccess?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ADJEventSuccess",
-                    "printedName": "AdjustSdk.ADJEventSuccess",
-                    "usr": "c:objc(cs)ADJEventSuccess"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)adjustEventTrackingSucceeded:",
-            "mangledName": "$s9MPAUInoic7KMncbheC28adjustEventTrackingSucceededyySo15ADJEventSuccessCSgF",
-            "moduleName": "MPAUInoic",
-            "objc_name": "adjustEventTrackingSucceeded:",
-            "declAttributes": [
-              "Final",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "adjustEventTrackingFailed",
-            "printedName": "adjustEventTrackingFailed(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "AdjustSdk.ADJEventFailure?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ADJEventFailure",
-                    "printedName": "AdjustSdk.ADJEventFailure",
-                    "usr": "c:objc(cs)ADJEventFailure"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)adjustEventTrackingFailed:",
-            "mangledName": "$s9MPAUInoic7KMncbheC25adjustEventTrackingFailedyySo15ADJEventFailureCSgF",
-            "moduleName": "MPAUInoic",
-            "objc_name": "adjustEventTrackingFailed:",
-            "declAttributes": [
-              "Final",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "KMncbhe",
-                "printedName": "MPAUInoic.KMncbhe",
-                "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe(im)init",
-            "mangledName": "$s9MPAUInoic7KMncbheCACycfc",
-            "moduleName": "MPAUInoic",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
-            ],
-            "init_kind": "Designated"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "c:@M@MPAUInoic@objc(cs)KMncbhe",
-        "mangledName": "$s9MPAUInoic7KMncbheC",
-        "moduleName": "MPAUInoic",
-        "declAttributes": [
-          "Final",
-          "ObjC"
-        ],
-        "superclassUsr": "c:objc(cs)NSObject",
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "OIjdne",
-            "printedName": "OIjdne",
-            "usr": "s:9MPAUInoic6OIjdneP",
-            "mangledName": "$s9MPAUInoic6OIjdneP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Rbchud",
-        "printedName": "Rbchud",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "shared",
-            "printedName": "shared",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Rbchud",
-                "printedName": "MPAUInoic.Rbchud",
-                "usr": "s:9MPAUInoic6RbchudC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6RbchudC6sharedACvpZ",
-            "mangledName": "$s9MPAUInoic6RbchudC6sharedACvpZ",
-            "moduleName": "MPAUInoic",
-            "static": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Rbchud",
-                    "printedName": "MPAUInoic.Rbchud",
-                    "usr": "s:9MPAUInoic6RbchudC"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9MPAUInoic6RbchudC6sharedACvgZ",
-                "mangledName": "$s9MPAUInoic6RbchudC6sharedACvgZ",
-                "moduleName": "MPAUInoic",
-                "static": true,
-                "implicit": true,
-                "declAttributes": [
-                  "Transparent",
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "pipeline",
-            "printedName": "pipeline",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Uncbucxi",
-                "printedName": "MPAUInoic.Uncbucxi",
-                "usr": "s:9MPAUInoic8Uncbucxi33_AC1D084B002528A126B4087F79D86223LLC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6RbchudC8pipeline33_AC1D084B002528A126B4087F79D86223LLAA8UncbucxiAELLCvp",
-            "mangledName": "$s9MPAUInoic6RbchudC8pipeline33_AC1D084B002528A126B4087F79D86223LLAA8UncbucxiAELLCvp",
-            "moduleName": "MPAUInoic",
-            "isInternal": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "fixedbinaryorder": 0,
-            "isLet": true,
-            "hasStorage": true
-          },
-          {
-            "kind": "Function",
-            "name": "nvuuae",
-            "printedName": "nvuuae(_:_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6RbchudC6nvuuaeyySDyS2SG_AEtF",
-            "mangledName": "$s9MPAUInoic6RbchudC6nvuuaeyySDyS2SG_AEtF",
-            "moduleName": "MPAUInoic",
-            "declAttributes": [
-              "Final"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:9MPAUInoic6RbchudC",
-        "mangledName": "$s9MPAUInoic6RbchudC",
-        "moduleName": "MPAUInoic",
-        "declAttributes": [
-          "Final",
-          "RawDocComment"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic"
-      },
-      {
-        "kind": "Import",
-        "name": "WebKit",
-        "printedName": "WebKit",
-        "declKind": "Import",
-        "moduleName": "MPAUInoic"
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Dezxre",
-        "printedName": "Dezxre",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "view",
-            "printedName": "view",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UIView",
-                "printedName": "UIKit.UIView",
-                "usr": "c:objc(cs)UIView"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6DezxreP4viewSo6UIViewCvp",
-            "mangledName": "$s9MPAUInoic6DezxreP4viewSo6UIViewCvp",
-            "moduleName": "MPAUInoic",
-            "protocolReq": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIView",
-                    "printedName": "UIKit.UIView",
-                    "usr": "c:objc(cs)UIView"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9MPAUInoic6DezxreP4viewSo6UIViewCvg",
-                "mangledName": "$s9MPAUInoic6DezxreP4viewSo6UIViewCvg",
-                "moduleName": "MPAUInoic",
-                "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
-                "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
-                "protocolReq": true,
-                "reqNewWitnessTableEntry": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "cistctg",
-            "printedName": "cistctg(u:jcui:bke:ets:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "URL",
-                "printedName": "Foundation.URL",
-                "usr": "s:10Foundation3URLV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6DezxreP7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
-            "mangledName": "$s9MPAUInoic6DezxreP7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
-            "moduleName": "MPAUInoic",
-            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
-            "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "stop",
-            "printedName": "stop()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6DezxreP4stopyyF",
-            "mangledName": "$s9MPAUInoic6DezxreP4stopyyF",
-            "moduleName": "MPAUInoic",
-            "genericSig": "<τ_0_0 where τ_0_0 : MPAUInoic.Dezxre>",
-            "sugared_genericSig": "<Self where Self : MPAUInoic.Dezxre>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Protocol",
-        "usr": "s:9MPAUInoic6DezxreP",
-        "mangledName": "$s9MPAUInoic6DezxreP",
-        "moduleName": "MPAUInoic",
-        "genericSig": "<τ_0_0 : AnyObject>",
-        "sugared_genericSig": "<Self : AnyObject>",
-        "declAttributes": [
-          "RawDocComment"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Ddiunc",
-        "printedName": "Ddiunc",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "wv",
-            "printedName": "wv",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "WebKit.WKWebView?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "WKWebView",
-                    "printedName": "WebKit.WKWebView",
-                    "usr": "c:objc(cs)WKWebView"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6DdiuncC2wv33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSo9WKWebViewCSgvp",
-            "mangledName": "$s9MPAUInoic6DdiuncC2wv33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSo9WKWebViewCSgvp",
-            "moduleName": "MPAUInoic",
-            "isInternal": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "fixedbinaryorder": 0,
-            "hasStorage": true
-          },
-          {
-            "kind": "Var",
-            "name": "hsiuos",
-            "printedName": "hsiuos",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6DdiuncC6hsiuos33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSSvp",
-            "mangledName": "$s9MPAUInoic6DdiuncC6hsiuos33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSSvp",
-            "moduleName": "MPAUInoic",
-            "isInternal": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "fixedbinaryorder": 1,
-            "hasStorage": true
-          },
-          {
-            "kind": "Var",
-            "name": "bcuan",
-            "printedName": "bcuan",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[Swift.String : Swift.String]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Dictionary",
-                    "printedName": "[Swift.String : Swift.String]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:SD"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6DdiuncC5bcuan33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSDyS2SGSgvp",
-            "mangledName": "$s9MPAUInoic6DdiuncC5bcuan33_7A78C9A70AE7AC4DCB7C48AF755EDE3DLLSDyS2SGSgvp",
-            "moduleName": "MPAUInoic",
-            "isInternal": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "fixedbinaryorder": 2,
-            "hasStorage": true
-          },
-          {
-            "kind": "Var",
-            "name": "view",
-            "printedName": "view",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UIView",
-                "printedName": "UIKit.UIView",
-                "usr": "c:objc(cs)UIView"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:9MPAUInoic6DdiuncC4viewSo6UIViewCvp",
-            "mangledName": "$s9MPAUInoic6DdiuncC4viewSo6UIViewCvp",
-            "moduleName": "MPAUInoic",
-            "declAttributes": [
-              "Final"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIView",
-                    "printedName": "UIKit.UIView",
-                    "usr": "c:objc(cs)UIView"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9MPAUInoic6DdiuncC4viewSo6UIViewCvg",
-                "mangledName": "$s9MPAUInoic6DdiuncC4viewSo6UIViewCvg",
-                "moduleName": "MPAUInoic",
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "cistctg",
-            "printedName": "cistctg(u:jcui:bke:ets:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "URL",
-                "printedName": "Foundation.URL",
-                "usr": "s:10Foundation3URLV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6DdiuncC7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
-            "mangledName": "$s9MPAUInoic6DdiuncC7cistctg1u4jcui3bke3etsy10Foundation3URLV_SSSgSSSDyS2SGtF",
-            "moduleName": "MPAUInoic",
-            "declAttributes": [
-              "Final"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "stop",
-            "printedName": "stop()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:9MPAUInoic6DdiuncC4stopyyF",
-            "mangledName": "$s9MPAUInoic6DdiuncC4stopyyF",
-            "moduleName": "MPAUInoic",
-            "declAttributes": [
-              "Final"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Ddiunc",
-                "printedName": "MPAUInoic.Ddiunc",
-                "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc(im)init",
-            "mangledName": "$s9MPAUInoic6DdiuncCACycfc",
-            "moduleName": "MPAUInoic",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "webView",
-            "printedName": "webView(_:decidePolicyFor:decisionHandler:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKWebView",
-                "printedName": "WebKit.WKWebView",
-                "usr": "c:objc(cs)WKWebView"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKNavigationAction",
-                "printedName": "WebKit.WKNavigationAction",
-                "usr": "c:objc(cs)WKNavigationAction"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(WebKit.WKNavigationActionPolicy) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "WKNavigationActionPolicy",
-                    "printedName": "WebKit.WKNavigationActionPolicy",
-                    "usr": "c:@E@WKNavigationActionPolicy"
-                  }
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)webView:decidePolicyForNavigationAction:decisionHandler:",
-            "mangledName": "$s9MPAUInoic6DdiuncC7webView_15decidePolicyFor15decisionHandlerySo05WKWebD0C_So18WKNavigationActionCySo0klF0VctF",
-            "moduleName": "MPAUInoic",
-            "objc_name": "webView:decidePolicyForNavigationAction:decisionHandler:",
-            "declAttributes": [
-              "Final",
-              "ObjC",
-              "Preconcurrency",
-              "Custom"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "webView",
-            "printedName": "webView(_:createWebViewWith:for:windowFeatures:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "WebKit.WKWebView?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "WKWebView",
-                    "printedName": "WebKit.WKWebView",
-                    "usr": "c:objc(cs)WKWebView"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKWebView",
-                "printedName": "WebKit.WKWebView",
-                "usr": "c:objc(cs)WKWebView"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKWebViewConfiguration",
-                "printedName": "WebKit.WKWebViewConfiguration",
-                "usr": "c:objc(cs)WKWebViewConfiguration"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKNavigationAction",
-                "printedName": "WebKit.WKNavigationAction",
-                "usr": "c:objc(cs)WKNavigationAction"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKWindowFeatures",
-                "printedName": "WebKit.WKWindowFeatures",
-                "usr": "c:objc(cs)WKWindowFeatures"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
-            "mangledName": "$s9MPAUInoic6DdiuncC7webView_09createWebD4With3for14windowFeaturesSo05WKWebD0CSgAI_So0kD13ConfigurationCSo18WKNavigationActionCSo08WKWindowJ0CtF",
-            "moduleName": "MPAUInoic",
-            "objc_name": "webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
-            "declAttributes": [
-              "Final",
-              "ObjC",
-              "Preconcurrency",
-              "Custom"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "userContentController",
-            "printedName": "userContentController(_:didReceive:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKUserContentController",
-                "printedName": "WebKit.WKUserContentController",
-                "usr": "c:objc(cs)WKUserContentController"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "WKScriptMessage",
-                "printedName": "WebKit.WKScriptMessage",
-                "usr": "c:objc(cs)WKScriptMessage"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@CM@MPAUInoic@objc(cs)Ddiunc(im)userContentController:didReceiveScriptMessage:",
-            "mangledName": "$s9MPAUInoic6DdiuncC21userContentController_10didReceiveySo06WKUserdE0C_So15WKScriptMessageCtF",
-            "moduleName": "MPAUInoic",
-            "objc_name": "userContentController:didReceiveScriptMessage:",
-            "declAttributes": [
-              "Final",
-              "ObjC",
-              "Preconcurrency",
-              "Custom"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "c:@M@MPAUInoic@objc(cs)Ddiunc",
-        "mangledName": "$s9MPAUInoic6DdiuncC",
-        "moduleName": "MPAUInoic",
-        "declAttributes": [
-          "Final",
-          "ObjC"
-        ],
-        "superclassUsr": "c:objc(cs)NSObject",
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Dezxre",
-            "printedName": "Dezxre",
-            "usr": "s:9MPAUInoic6DezxreP",
-            "mangledName": "$s9MPAUInoic6DezxreP"
           }
         ]
       },
@@ -9438,6 +9438,20 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Ddiunc.swift",
+      "kind": "StringLiteral",
+      "offset": 344,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Ddiunc.swift",
+      "kind": "StringLiteral",
+      "offset": 1232,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
       "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Knbvyte.swift",
       "kind": "Array",
       "offset": 1118,
@@ -9457,20 +9471,6 @@
       "offset": 2912,
       "length": 4,
       "value": "true"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Ddiunc.swift",
-      "kind": "StringLiteral",
-      "offset": 344,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Ddiunc.swift",
-      "kind": "StringLiteral",
-      "offset": 1232,
-      "length": 2,
-      "value": "\"\""
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/StellarConductor.swift",
@@ -9638,7 +9638,7 @@
       "kind": "IntegerLiteral",
       "offset": 2840,
       "length": 10,
-      "value": "1782455531"
+      "value": "1782530785"
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/26\/06\/0625-印尼\/2\/MPAUInoic\/MPAUInoic\/Szwzae.swift",
